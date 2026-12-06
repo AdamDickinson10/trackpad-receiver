@@ -23,4 +23,4 @@ Download the latest ZIP from the repository’s [Releases page](https://github.c
 
 The ZIP is an unsigned, unnotarized development build. For straightforward public distribution, the app will need Developer ID signing and notarization. The repository also contains the Xcode project so you can build the source yourself.
 
-When a release is published, GitHub Actions builds the app and attaches the ZIP to that release automatically.
+The `v0.1.0` release contains the current downloadable ZIP. Later releases can include updated ZIPs as they are built.
