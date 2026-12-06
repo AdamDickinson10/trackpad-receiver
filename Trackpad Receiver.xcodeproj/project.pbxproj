@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		66CACFB72FCE546200A9881C /* UDPMouseServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CACFB62FCE546200A9881C /* UDPMouseServer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		66CACF9A2FCE539500A9881C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66CACF842FCE539300A9881C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 66CACF8B2FCE539300A9881C;
+			remoteInfo = iPhoneMagicTrackpadReceiver;
+		};
+		66CACFA42FCE539500A9881C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66CACF842FCE539300A9881C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 66CACF8B2FCE539300A9881C;
+			remoteInfo = iPhoneMagicTrackpadReceiver;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		66CACF8C2FCE539300A9881C /* Trackpad Receiver.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Trackpad Receiver.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		66CACF992FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iPhoneMagicTrackpadReceiverTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		66CACFA32FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iPhoneMagicTrackpadReceiverUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		66CACFB62FCE546200A9881C /* UDPMouseServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UDPMouseServer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		66CACF8E2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iPhoneMagicTrackpadReceiver;
+			sourceTree = "<group>";
+		};
+		66CACF9C2FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iPhoneMagicTrackpadReceiverTests;
+			sourceTree = "<group>";
+		};
+		66CACFA62FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iPhoneMagicTrackpadReceiverUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		66CACF892FCE539300A9881C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACF962FCE539500A9881C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACFA02FCE539500A9881C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		66CACF832FCE539300A9881C = {
+			isa = PBXGroup;
+			children = (
+				66CACFB62FCE546200A9881C /* UDPMouseServer.swift */,
+				66CACF8E2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */,
+				66CACF9C2FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests */,
+				66CACFA62FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests */,
+				66CACF8D2FCE539300A9881C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		66CACF8D2FCE539300A9881C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				66CACF8C2FCE539300A9881C /* Trackpad Receiver.app */,
+				66CACF992FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests.xctest */,
+				66CACFA32FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		66CACF8B2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66CACFAD2FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiver" */;
+			buildPhases = (
+				66CACF882FCE539300A9881C /* Sources */,
+				66CACF892FCE539300A9881C /* Frameworks */,
+				66CACF8A2FCE539300A9881C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				66CACF8E2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */,
+			);
+			name = iPhoneMagicTrackpadReceiver;
+			packageProductDependencies = (
+			);
+			productName = iPhoneMagicTrackpadReceiver;
+			productReference = 66CACF8C2FCE539300A9881C /* Trackpad Receiver.app */;
+			productType = "com.apple.product-type.application";
+		};
+		66CACF982FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66CACFB02FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiverTests" */;
+			buildPhases = (
+				66CACF952FCE539500A9881C /* Sources */,
+				66CACF962FCE539500A9881C /* Frameworks */,
+				66CACF972FCE539500A9881C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				66CACF9B2FCE539500A9881C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				66CACF9C2FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests */,
+			);
+			name = iPhoneMagicTrackpadReceiverTests;
+			packageProductDependencies = (
+			);
+			productName = iPhoneMagicTrackpadReceiverTests;
+			productReference = 66CACF992FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		66CACFA22FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66CACFB32FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiverUITests" */;
+			buildPhases = (
+				66CACF9F2FCE539500A9881C /* Sources */,
+				66CACFA02FCE539500A9881C /* Frameworks */,
+				66CACFA12FCE539500A9881C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				66CACFA52FCE539500A9881C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				66CACFA62FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests */,
+			);
+			name = iPhoneMagicTrackpadReceiverUITests;
+			packageProductDependencies = (
+			);
+			productName = iPhoneMagicTrackpadReceiverUITests;
+			productReference = 66CACFA32FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		66CACF842FCE539300A9881C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					66CACF8B2FCE539300A9881C = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					66CACF982FCE539500A9881C = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 66CACF8B2FCE539300A9881C;
+					};
+					66CACFA22FCE539500A9881C = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 66CACF8B2FCE539300A9881C;
+					};
+				};
+			};
+			buildConfigurationList = 66CACF872FCE539300A9881C /* Build configuration list for PBXProject "Trackpad Receiver" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 66CACF832FCE539300A9881C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 66CACF8D2FCE539300A9881C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				66CACF8B2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */,
+				66CACF982FCE539500A9881C /* iPhoneMagicTrackpadReceiverTests */,
+				66CACFA22FCE539500A9881C /* iPhoneMagicTrackpadReceiverUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		66CACF8A2FCE539300A9881C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACF972FCE539500A9881C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACFA12FCE539500A9881C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		66CACF882FCE539300A9881C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66CACFB72FCE546200A9881C /* UDPMouseServer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACF952FCE539500A9881C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66CACF9F2FCE539500A9881C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		66CACF9B2FCE539500A9881C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 66CACF8B2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */;
+			targetProxy = 66CACF9A2FCE539500A9881C /* PBXContainerItemProxy */;
+		};
+		66CACFA52FCE539500A9881C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 66CACF8B2FCE539300A9881C /* iPhoneMagicTrackpadReceiver */;
+			targetProxy = 66CACFA42FCE539500A9881C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		66CACFAB2FCE539500A9881C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		66CACFAC2FCE539500A9881C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		66CACFAE2FCE539500A9881C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Trackpad Receiver";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.trackpadreceiver;
+				PRODUCT_NAME = "Trackpad Receiver";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		66CACFAF2FCE539500A9881C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Trackpad Receiver";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.trackpadreceiver;
+				PRODUCT_NAME = "Trackpad Receiver";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		66CACFB12FCE539500A9881C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.iPhoneMagicTrackpadReceiverTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneMagicTrackpadReceiver.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneMagicTrackpadReceiver";
+			};
+			name = Debug;
+		};
+		66CACFB22FCE539500A9881C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.iPhoneMagicTrackpadReceiverTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPhoneMagicTrackpadReceiver.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iPhoneMagicTrackpadReceiver";
+			};
+			name = Release;
+		};
+		66CACFB42FCE539500A9881C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.iPhoneMagicTrackpadReceiverUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = iPhoneMagicTrackpadReceiver;
+			};
+			name = Debug;
+		};
+		66CACFB52FCE539500A9881C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.adamdickinson.iPhoneMagicTrackpadReceiverUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = iPhoneMagicTrackpadReceiver;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		66CACF872FCE539300A9881C /* Build configuration list for PBXProject "Trackpad Receiver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66CACFAB2FCE539500A9881C /* Debug */,
+				66CACFAC2FCE539500A9881C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		66CACFAD2FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66CACFAE2FCE539500A9881C /* Debug */,
+				66CACFAF2FCE539500A9881C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		66CACFB02FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiverTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66CACFB12FCE539500A9881C /* Debug */,
+				66CACFB22FCE539500A9881C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		66CACFB32FCE539500A9881C /* Build configuration list for PBXNativeTarget "iPhoneMagicTrackpadReceiverUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66CACFB42FCE539500A9881C /* Debug */,
+				66CACFB52FCE539500A9881C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 66CACF842FCE539300A9881C /* Project object */;
+}
