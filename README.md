@@ -17,10 +17,10 @@ The receiver is a separate macOS app. GitHub hosts its source; the iPhone app st
 
 This receiver advertises the Bonjour service and UDP protocol expected by the iPhone app. The receiver and iPhone must be on the same local network, and local network access must be allowed in macOS and iOS settings.
 
-## Distribution
+## Download
 
-The repository contains source code and an Xcode project. It does not include an Apple Developer ID signed or notarized release. A signed, notarized download can be added once the distributor’s Developer ID signing and notarization credentials are configured.
+Download the latest ZIP from the repository’s [Releases page](https://github.com/AdamDickinson10/trackpad-receiver/releases). GitHub Releases keep the ZIP available until the release or repository is deleted; the temporary Actions build artifact expires after 30 days.
 
-## Build artifact
+The ZIP is an unsigned, unnotarized development build. For straightforward public distribution, the app will need Developer ID signing and notarization. The repository also contains the Xcode project so you can build the source yourself.
 
-GitHub Actions builds an unsigned `.app` archive on each push. You can download it from the repository’s **Actions** page. The artifact is for development use and is not notarized for general distribution.
+When a release is published, GitHub Actions builds the app and attaches the ZIP to that release automatically.
